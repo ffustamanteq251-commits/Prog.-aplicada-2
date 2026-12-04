@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Configuración básica de caracteres y adaptación a pantallas -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fusqui Perfumería y Accesorios</title>
+
+  <!-- Enlace a Bootstrap 5 desde CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Estilos básicos con paleta crema (#faf3eb), rosado (#e87a84) y blanco (#ffffff) -->
+  <style>
+    body {
+      background-color: #ffffff;
+      color: #3b2e2e;
+    }
+
+    .bg-crema {
+      background-color: #faf3eb;
+    }
+
+    .text-rosado {
+      color: #e87a84 !important;
+    }
+
+    .btn-rosado {
+      background-color: #e87a84;
+      border-color: #e87a84;
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .btn-rosado:hover {
+      background-color: #d4626d;
+      border-color: #d4626d;
+      color: #ffffff;
+    }
+
+    .btn-borde-rosado {
+      background-color: #ffffff;
+      border-color: #e87a84;
+      color: #d4626d;
+      font-weight: 600;
+    }
+
+    .btn-borde-rosado:hover {
+      background-color: #faf3eb;
+      border-color: #d4626d;
+      color: #d4626d;
+    }
+
+    .badge-rosado {
+      background-color: #faf3eb;
+      color: #d4626d;
+      border: 1px solid #e87a84;
+    }
+
+    .logo-fijo {
+      height: 54px;
+      width: auto;
+      display: block;
+    }
+
+    .foto-producto {
+      height: 210px;
+      width: 100%;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Franja blanca superior del encabezado con logo fijo a un costado, nombre y enlaces simples -->
+  <header class="bg-white border-bottom py-2">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-3">
+      <!-- Logo fijo embebido en SVG + nombre del negocio -->
+      <a href="#inicio" class="d-flex align-items-center text-decoration-none gap-2">
+        <img
+          src="Imagen_logo.jpeg"
+          alt="Logo de Fusqui Perfumería y Accesorios"
+          class="logo-fijo"
+        />
+        <span class="fw-bold text-rosado fs-5">Fusqui Perfumería y Accesorios</span>
+      </a>
+
+      <!-- Enlaces simples de navegación sin botón de tres rayitas -->
+      <nav class="d-flex flex-wrap gap-3">
+        <a href="#inicio" class="text-decoration-none text-dark fw-medium">Inicio</a>
+        <a href="#productos" class="text-decoration-none text-dark fw-medium">Productos</a>
+        <a href="#catalogos" class="text-decoration-none text-dark fw-medium">Catálogos</a>
+        <a href="#inscripciones" class="text-decoration-none text-dark fw-medium">Inscripciones</a>
+        <a href="#contacto" class="text-decoration-none text-dark fw-medium">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Sección de presentación principal -->
+  <section id="inicio" class="bg-crema py-5 border-bottom">
+    <div class="container py-2">
+      <h1 class="display-5 fw-bold mb-3">Fusqui Perfumería y Accesorios</h1>
+      <p class="lead mb-3">
+        Página informativa para realizar pedidos, consultas e inscripciones. Ofrecemos maquillaje, colonias y perfumes para hombre y mujer, aretes y productos de las marcas <strong>Yanbal</strong>, <strong>Cyzone</strong>, <strong>Ésika</strong>, <strong>Azzorti</strong>, <strong>L'Bel</strong> y <strong>Natura</strong>, además de electrodomésticos como sangucheras, ollas a presión, licuadoras, hornos, maletas y más.
+      </p>
+      <p class="mb-4">
+        También puedes inscribirte para vender productos, recibir beneficios al inscribirte y pasar tu primer pedido, y obtener regalos o beneficios adicionales cuando las personas que inscribas realicen pedidos.
+      </p>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="#productos" class="btn btn-rosado">Ver productos</a>
+        <a href="#catalogos" class="btn btn-borde-rosado">Solicitar catálogos</a>
+        <a href="#inscripciones" class="btn btn-borde-rosado">Inscripciones y beneficios</a>
+        <a href="#contacto" class="btn btn-borde-rosado">Contactar a la dueña</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de productos (muestra informativa sin precios) -->
+  <section id="productos" class="py-5 bg-white">
+    <div class="container">
+      <div class="mb-4">
+        <h2 class="fw-bold mb-2">Productos y marcas</h2>
+        <p class="text-secondary mb-0">
+          Muestra informativa de nuestros productos y marcas de campaña (Yanbal, Cyzone, Ésika, Azzorti, L'Bel y Natura).
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <!-- Perfumes y colonias de mujer -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=800&q=80"
+              alt="Perfumes y colonias para mujer"
+              class="card-img-top foto-producto"
+            />
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-rosado align-self-start mb-2">Perfumería</span>
+              <h3 class="h5 card-title fw-bold">Perfumes y colonias para mujer</h3>
+              <p class="card-text text-secondary flex-grow-1">
+                Fragancias femeninas de distintos aromas disponibles según la campaña del mes.
+              </p>
+              <a href="#contacto" class="btn btn-borde-rosado btn-sm mt-2">Consultar pedido</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Colonias y perfumes para hombre -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=800&q=80"
+              alt="Colonias y perfumes para hombre"
+              class="card-img-top foto-producto"
+            />
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-rosado align-self-start mb-2">Perfumería</span>
+              <h3 class="h5 card-title fw-bold">Colonias y perfumes para hombre</h3>
+              <p class="card-text text-secondary flex-grow-1">
+                Colonias y perfumes masculinos para uso diario o regalo según catálogo.
+              </p>
+              <a href="#contacto" class="btn btn-borde-rosado btn-sm mt-2">Consultar pedido</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Maquillaje y aretes -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?auto=format&fit=crop&w=800&q=80"
+              alt="Maquillaje y aretes"
+              class="card-img-top foto-producto"
+            />
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-rosado align-self-start mb-2">Belleza y accesorios</span>
+              <h3 class="h5 card-title fw-bold">Maquillaje y aretes</h3>
+              <p class="card-text text-secondary flex-grow-1">
+                Maquillaje y aretes de las marcas Yanbal, Cyzone, Ésika, Azzorti, L'Bel y Natura.
+              </p>
+              <a href="#contacto" class="btn btn-borde-rosado btn-sm mt-2">Consultar pedido</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electrodomésticos (Olla a presión Whitehome) -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1585515320310-259814833e62?auto=format&fit=crop&w=800&q=80"
+              alt="Olla a presión marca Whitehome"
+              class="card-img-top foto-producto"
+            />
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-rosado align-self-start mb-2">Hogar</span>
+              <h3 class="h5 card-title fw-bold">Electrodomésticos</h3>
+              <p class="card-text text-secondary flex-grow-1">
+                Olla a presión marca Whitehome, sangucheras, licuadoras y hornos para el hogar.
+              </p>
+              <a href="#contacto" class="btn btn-borde-rosado btn-sm mt-2">Consultar pedido</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Maletas y más productos -->
+        <div class="col-md-6 col-lg-4">
+          <div class="card h-100 shadow-sm">
+            <img
+              src="https://images.unsplash.com/photo-1565026057447-bc90a3dceb87?auto=format&fit=crop&w=800&q=80"
+              alt="Maletas y artículos"
+              class="card-img-top foto-producto"
+            />
+            <div class="card-body d-flex flex-column">
+              <span class="badge badge-rosado align-self-start mb-2">Viaje y hogar</span>
+              <h3 class="h5 card-title fw-bold">Maletas y más productos</h3>
+              <p class="card-text text-secondary flex-grow-1">
+                Maletas y otros artículos disponibles para consulta y pedido directo.
+              </p>
+              <a href="#contacto" class="btn btn-borde-rosado btn-sm mt-2">Consultar pedido</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de catálogos virtuales de campaña -->
+  <section id="catalogos" class="py-5 bg-white border-top">
+  <div class="container">
+    <h2 class="mb-3">Solicitar catálogos</h2>
+    <p class="text-muted mb-4">
+      Completa esta única solicitud para recibir los catálogos virtuales de campaña de nuestras marcas disponibles.
+    </p>
+
+    <div class="card border-0 shadow-sm">
+      <div class="card-body p-4">
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label for="nombreCatalogo" class="form-label">Tu nombre</label>
+              <input type="text" class="form-control" id="nombreCatalogo" placeholder="Ej. Camila Rojas" required>
+            </div>
+
+            <div class="col-md-6">
+              <label for="contactoCatalogo" class="form-label">WhatsApp o teléfono</label>
+              <input type="text" class="form-control" id="contactoCatalogo" placeholder="Ej. 987654321" required>
+            </div>
+
+            <div class="col-12">
+              <label class="form-label d-block">Selecciona las marcas de catálogo que deseas:</label>
+              <div class="row g-2">
+                <div class="col-6 col-md-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="Yanbal" id="marcaYanbal">
+                    <label class="form-check-label" for="marcaYanbal">Yanbal</label>
+                  </div>
+                </div>
+                <div class="col-6 col-md-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="Cyzone" id="marcaCyzone">
+                    <label class="form-check-label" for="marcaCyzone">Cyzone</label>
+                  </div>
+                </div>
+                <div class="col-6 col-md-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="Ésika" id="marcaEsika">
+                    <label class="form-check-label" for="marcaEsika">Ésika</label>
+                  </div>
+                </div>
+                <div class="col-6 col-md-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="Azzorti" id="marcaAzzorti">
+                    <label class="form-check-label" for="marcaAzzorti">Azzorti</label>
+                  </div>
+                </div>
+                <div class="col-6 col-md-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="L'Bel" id="marcaLbel">
+                    <label class="form-check-label" for="marcaLbel">L'Bel</label>
+                  </div>
+                </div>
+                <div class="col-6 col-md-4">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" value="Natura" id="marcaNatura">
+                    <label class="form-check-label" for="marcaNatura">Natura</label>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary">Solicitar catálogos</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Sección de inscripciones y beneficios -->
+  <section id="inscripciones" class="py-5 bg-white">
+    <div class="container">
+      <div class="mb-4">
+        <h2 class="fw-bold mb-2">Inscripciones y beneficios</h2>
+        <p class="text-secondary mb-0">
+          Conoce los beneficios al inscribirte, pasar tu primer pedido y traer a más personas que hagan pedidos.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100 bg-crema shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-bold text-rosado">Al inscribirte y pasar tu primer pedido</h3>
+              <ul class="mb-0 text-secondary">
+                <li class="mb-2">Acceso a los catálogos virtuales y campañas de cada mes.</li>
+                <li class="mb-2">Beneficios y regalos al realizar tu primer pedido según campaña.</li>
+                <li>Atención directa para resolver dudas sobre productos y pedidos.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-6">
+          <div class="card h-100 bg-crema shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-bold text-rosado">Al traer a más personas a inscribirse</h3>
+              <ul class="mb-0 text-secondary">
+                <li class="mb-2">Más beneficios y regalos cuando tus inscritos pasen pedidos de distintos productos.</li>
+                <li class="mb-2">Incentivos por invitar a nuevos vendedores o clientes a inscribirse.</li>
+                <li>Oportunidad de generar ingresos compartiendo los productos y catálogos.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección de contacto directo con la dueña -->
+  <section id="contacto" class="py-5 bg-crema border-top">
+    <div class="container">
+      <div class="mb-4">
+        <h2 class="fw-bold mb-2">Contacto con la dueña</h2>
+        <p class="text-secondary mb-0">
+          Comunícate con la dueña de Fusqui Perfumería y Accesorios para pedidos, consultas o inscripciones.
+        </p>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-md-5">
+          <div class="card h-100 bg-white shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-bold text-rosado">Datos de atención</h3>
+              <p class="mb-2"><strong>Negocio:</strong> Fusqui Perfumería y Accesorios</p>
+              <p class="mb-2"><strong>Contacto:</strong> Dueña del negocio</p>
+              <p class="mb-0 text-secondary">
+                Atención para pedidos de productos, solicitud de catálogos virtuales, consultas e inscripciones.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-7">
+          <div class="card bg-white shadow-sm">
+            <div class="card-body">
+              <h3 class="h5 card-title fw-bold text-rosado mb-3">Formulario de pedido, consulta o inscripción</h3>
+              <form action="#" method="get">
+                <div class="mb-3">
+                  <label for="nombre" class="form-label">Nombre completo</label>
+                  <input type="text" class="form-control" id="nombre" placeholder="Escribe tu nombre" />
+                </div>
+                <div class="mb-3">
+                  <label for="telefono" class="form-label">Teléfono o medio de contacto</label>
+                  <input type="text" class="form-control" id="telefono" placeholder="Escribe tu número o correo" />
+                </div>
+                <div class="mb-3">
+                  <label for="motivo" class="form-label">Motivo</label>
+                  <select class="form-select" id="motivo">
+                    <option selected>Pedido de productos</option>
+                    <option>Consulta de productos o catálogos</option>
+                    <option>Inscripción y beneficios</option>
+                  </select>
+                </div>
+                <div class="mb-3">
+                  <label for="mensaje" class="form-label">Mensaje</label>
+                  <textarea class="form-control" id="mensaje" rows="3" placeholder="Escribe los productos que buscas, catálogos o tu solicitud de inscripción"></textarea>
+                </div>
+                <button type="submit" class="btn btn-rosado">Enviar solicitud</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página sencillo -->
+  <footer class="bg-white border-top py-3">
+    <div class="container text-center">
+      <p class="mb-0 text-secondary">
+        Fusqui Perfumería y Accesorios — Perfumería, maquillaje, aretes, marcas de campaña, electrodomésticos, maletas e inscripciones.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script básico de Bootstrap 5 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
